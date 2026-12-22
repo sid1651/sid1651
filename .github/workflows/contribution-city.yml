@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Generate Contribution City
 
 on:
   schedule:
@@ -16,15 +16,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate snake animations
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg?palette=github-light
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#8E2DE2&color_dot_border=#4A00E0
+      - uses: actions/checkout@v4
 
-      - name: Push snake to output branch
+      - name: Draw the city
+        run: node scripts/contribution-city.mjs "$GITHUB_REPOSITORY_OWNER" dist/contribution-city.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push it to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

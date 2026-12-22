@@ -125,15 +125,11 @@ Production-style modules for inventory, orders, role-based access, admin dashboa
 
 ---
 
-<!-- ════════════════════ SNAKE ANIMATION ════════════════════ -->
-## <img src="https://img.icons8.com/fluency/48/snake.png" width="30" align="top" alt="Snake" /> Contribution Snake
+<!-- ════════════════════ CONTRIBUTION CITY ════════════════════ -->
+## <img src="https://img.icons8.com/fluency/48/city.png" width="30" align="top" alt="City" /> Contribution City
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sid1651/sid1651/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sid1651/sid1651/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/sid1651/sid1651/output/github-snake-dark.svg" alt="Contribution Snake" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/sid1651/sid1651/output/contribution-city.svg" width="100%" alt="Animated night city built from my GitHub contributions, one tower per active day, with a badminton rally across the sky" />
 </div>
 
 ---
