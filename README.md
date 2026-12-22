@@ -125,11 +125,11 @@ Production-style modules for inventory, orders, role-based access, admin dashboa
 
 ---
 
-<!-- ════════════════════ CONTRIBUTION CITY ════════════════════ -->
-## <img src="https://img.icons8.com/fluency/48/city.png" width="30" align="top" alt="City" /> Contribution City
+<!-- ════════════════════ LIVING CONTRIBUTIONS ════════════════════ -->
+## <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="30" align="top" alt="Contributions" /> Living Contributions
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sid1651/sid1651/output/contribution-city.svg" width="100%" alt="Animated night city built from my GitHub contributions, one tower per active day, with a badminton rally across the sky" />
+  <img src="https://raw.githubusercontent.com/sid1651/sid1651/output/living-contributions.svg" width="100%" alt="My contribution graph, one pixel per day, flying apart to form my name, a code tag, a shuttlecock and a rocket" />
 </div>
 
 ---
@@ -158,5 +158,9 @@ Production-style modules for inventory, orders, role-based access, admin dashboa
   <i>"Building practical software from scratch and turning ideas into working applications."</i>
 </div>
 
-<!-- ════════════════════ ANIMATED FOOTER ════════════════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:4A00E0,100:8E2DE2&height=140&section=footer" width="100%" />
+<!-- ════════════════════ FOOTER ════════════════════ -->
+<br/>
+
+<div align="center">
+  <img src="assets/your-serve.svg" width="100%" alt="Your serve: a shuttlecock is rallied over a badminton net" />
+</div>

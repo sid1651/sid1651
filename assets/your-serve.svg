@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-labelledby="t">
+<title id="t">Your serve: a shuttlecock is rallied over a badminton net</title>
+<defs>
+<linearGradient id="tr" gradientUnits="userSpaceOnUse" x1="90" x2="810"><stop stop-color="#a03cff"/><stop offset="1" stop-color="#22d9ff"/></linearGradient>
+<pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M7 0H0V7" fill="none" stroke="#6d72b8" stroke-width=".8"/></pattern>
+<g id="sh"><path d="M-1-3.4L-19-9.5Q-22 0-19 9.5L-1 3.4Z" fill="#f4f7ff"/><path d="M-2-1.7L-19-4.6M-2 0H-20.500M-2 1.700L-19 4.600M-11.500-6.500V6.500" stroke="#8f9bd6" fill="none"/><path d="M-2-4Q7-4 7 0T-2 4Z" fill="#fff"/><path d="M-2-4v8" stroke="#22d9ff" stroke-width="2.200"/></g>
+<g id="ra"><path d="M0 14V-6" stroke="#8e2de2" stroke-width="6" stroke-linecap="round"/><path d="M0-6V-34" stroke="#c9d2ff" stroke-width="2.500"/><ellipse cy="-54" rx="15.500" ry="20" fill="#8e2de2" fill-opacity=".2" stroke="#22d9ff" stroke-width="2.500"/><path d="M-8-70V-38M0-74V-34M8-70V-38M-14-62H14M-15-54H15M-14-46H14" stroke="#c9d2ff" stroke-width=".7" opacity=".75"/></g>
+</defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;text-anchor:middle}</style>
+<rect width="900" height="210" rx="16" fill="#0a0a18"/>
+<path d="M50 178H850" stroke="url(#tr)" stroke-width="2"/>
+<path d="M450 178V92" stroke="#c9d2ff" stroke-width="3"/><path d="M432 96h36v44h-36z" fill="url(#mesh)"/><path d="M430 95h40" stroke="#fff" stroke-width="3.500"/>
+<g transform="translate(74 158)"><g><animateTransform attributeName="transform" type="rotate" values="0;38;-24;-24;0" keyTimes="0;.07;.3;.9;1" dur="4s" repeatCount="indefinite"/><use href="#ra"/></g></g>
+<g transform="translate(826 158)"><g><animateTransform attributeName="transform" type="rotate" values="0;-38;24;24;0" keyTimes="0;.07;.3;.9;1" dur="4s" begin="-2s" repeatCount="indefinite"/><use href="#ra"/></g></g>
+<g><animate attributeName="opacity" values="1;0" keyTimes="0;.5" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+<path d="M88 106Q450-60 812 106" pathLength="100" fill="none" stroke="url(#tr)" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 300" stroke-dashoffset="14"><animate attributeName="stroke-dashoffset" values="14;-85;-85" keyTimes="0;.5;1" calcMode="spline" keySplines=".2 .5 .65 .8;0 0 1 1" dur="4s" repeatCount="indefinite"/></path>
+<g><use href="#sh"/><animateMotion path="M88 106Q450-60 812 106" rotate="auto" keyPoints="0;1;1" keyTimes="0;.5;1" calcMode="spline" keySplines=".2 .5 .65 .8;0 0 1 1" dur="4s" repeatCount="indefinite"/></g></g>
+<g opacity="0"><animate attributeName="opacity" values="0;1" keyTimes="0;.5" calcMode="discrete" dur="4s" repeatCount="indefinite"/>
+<path d="M812 106Q450-10 88 106" pathLength="100" fill="none" stroke="url(#tr)" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 300" stroke-dashoffset="14"><animate attributeName="stroke-dashoffset" values="14;14;-85" keyTimes="0;.5;1" calcMode="spline" keySplines="0 0 1 1;.2 .5 .65 .8" dur="4s" repeatCount="indefinite"/></path>
+<g><use href="#sh"/><animateMotion path="M812 106Q450-10 88 106" rotate="auto" keyPoints="0;0;1" keyTimes="0;.5;1" calcMode="spline" keySplines="0 0 1 1;.2 .5 .65 .8" dur="4s" repeatCount="indefinite"/></g></g>
+<text x="270" y="152" font-size="26" font-weight="700" fill="#fff">Your serve.</text>
+<text x="630" y="150" font-size="15" fill="#aeb4e6">Say hi, I'll return it.</text>
+</svg>

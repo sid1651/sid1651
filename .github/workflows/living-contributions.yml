@@ -1,4 +1,4 @@
-name: Generate Contribution City
+name: Generate Living Contributions
 
 on:
   schedule:
@@ -18,8 +18,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Draw the city
-        run: node scripts/contribution-city.mjs "$GITHUB_REPOSITORY_OWNER" dist/contribution-city.svg
+      - name: Draw the animation
+        run: node scripts/living-contributions.mjs "$GITHUB_REPOSITORY_OWNER" dist/living-contributions.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
